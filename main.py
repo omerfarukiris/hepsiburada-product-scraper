@@ -83,7 +83,7 @@ if x == "1":
             break
 
     print("=" * 100)
-    print("Kategori Raparu")
+    print("Kategori Raporu")
     print(f"Toplam Ürün sayısı:{total_product}")
     print("=" * 100)
 
@@ -128,6 +128,6 @@ elif x == "2":
             break
 
     print("=" * 100)
-    print("Kategori Raparu")
+    print("Kategori Raporu")
     print(f"Toplam Ürün sayısı:{total_product}")
     print("=" * 100)
